@@ -1,0 +1,75 @@
+{
+  "total_lines": 64,
+  "flagged_lines": 15,
+  "flagged_charge": 476.18,
+  "total_charge": 2475.66,
+  "by_status": {
+    "FREQUENCY_EXCEEDED": {
+      "count": 1,
+      "charge": 31.05
+    },
+    "MEDICAL_NECESSITY_FAIL": {
+      "count": 8,
+      "charge": 268.92
+    },
+    "MISSING_DIAGNOSIS": {
+      "count": 6,
+      "charge": 176.21
+    },
+    "NO_RULE_ON_FILE": {
+      "count": 12,
+      "charge": 1022.34
+    },
+    "PASS": {
+      "count": 37,
+      "charge": 977.14
+    }
+  },
+  "by_cpt": {
+    "71046": {
+      "count": 9,
+      "flagged": 0,
+      "charge": 706.35
+    },
+    "80061": {
+      "count": 5,
+      "flagged": 3,
+      "charge": 197.07
+    },
+    "82306": {
+      "count": 6,
+      "flagged": 2,
+      "charge": 260.32
+    },
+    "83036": {
+      "count": 13,
+      "flagged": 4,
+      "charge": 328.87
+    },
+    "84443": {
+      "count": 9,
+      "flagged": 2,
+      "charge": 305.23
+    },
+    "85025": {
+      "count": 8,
+      "flagged": 1,
+      "charge": 146.49
+    },
+    "85610": {
+      "count": 2,
+      "flagged": 1,
+      "charge": 25.89
+    },
+    "87086": {
+      "count": 9,
+      "flagged": 2,
+      "charge": 189.45
+    },
+    "99213": {
+      "count": 3,
+      "flagged": 0,
+      "charge": 315.99
+    }
+  }
+}
